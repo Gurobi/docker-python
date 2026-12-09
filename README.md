@@ -12,6 +12,10 @@ See Gurobi's [release and support history](https://support.gurobi.com/hc/en-us/a
 * [14.0.0_3.12](https://github.com/Gurobi/docker-python/blob/master/14.0.0/Dockerfile_3.12) Gurobi with Python 3.12
 * [14.0.0_3.13](https://github.com/Gurobi/docker-python/blob/master/14.0.0/Dockerfile_3.13) Gurobi with Python 3.13
 * [14.0.0_3.14](https://github.com/Gurobi/docker-python/blob/master/14.0.0/Dockerfile_3.14) Gurobi with Python 3.14
+* [13.0.4_3.10, 13.0.4](https://github.com/Gurobi/docker-python/blob/master/13.0.4/Dockerfile_3.10) Gurobi with Python 3.10
+* [13.0.4_3.11](https://github.com/Gurobi/docker-python/blob/master/13.0.4/Dockerfile_3.11) Gurobi with Python 3.11
+* [13.0.4_3.12](https://github.com/Gurobi/docker-python/blob/master/13.0.4/Dockerfile_3.12) Gurobi with Python 3.12
+* [13.0.4_3.13](https://github.com/Gurobi/docker-python/blob/master/13.0.4/Dockerfile_3.13) Gurobi with Python 3.13
 * [13.0.3_3.10, 13.0.3](https://github.com/Gurobi/docker-python/blob/master/13.0.3/Dockerfile_3.10) Gurobi with Python 3.10
 * [13.0.3_3.11](https://github.com/Gurobi/docker-python/blob/master/13.0.3/Dockerfile_3.11) Gurobi with Python 3.11
 * [13.0.3_3.12](https://github.com/Gurobi/docker-python/blob/master/13.0.3/Dockerfile_3.12) Gurobi with Python 3.12
